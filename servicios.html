@@ -1,0 +1,383 @@
+<!doctype html>
+<html lang="es">
+
+<head>
+<meta charset="utf-8">
+<title>Servicios | Banco Noris</title>
+
+<style>
+
+body{
+margin:0;
+font-family:Arial, sans-serif;
+background:#f4f6f9;
+}
+
+/* NAVBAR */
+
+.navbar{
+position:sticky;
+top:0;
+background:white;
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:15px 30px;
+box-shadow:0 2px 5px rgba(0,0,0,0.1);
+z-index:1000;
+}
+
+.logo{
+font-size:36px;
+font-weight:bold;
+color:#003399;
+display:flex;
+align-items:center;
+gap:10px;
+}
+
+.logo img{
+width:100px;
+height:100px;
+}
+
+.nav-buttons{
+display:flex;
+gap:20px;
+}
+
+.nav-btn{
+color:#003399;
+text-decoration:none;
+font-weight:600;
+font-size:18px;
+padding:8px 15px;
+border-bottom:3px solid transparent;
+transition:0.3s;
+}
+
+.nav-btn:hover{
+border-bottom:3px solid #0055cc;
+color:#0055cc;
+}
+
+/* SECCION SERVICIOS */
+
+.servicios{
+background-image:url("fondobanco.jpg.jpg");
+background-size:cover;
+background-position:center;
+padding:100px 40px;
+}
+
+.servicios-overlay{
+background:rgba(255,255,255,0.92);
+padding:60px;
+border-radius:12px;
+}
+
+.servicios h1{
+text-align:center;
+font-size:42px;
+color:#003399;
+margin-bottom:60px;
+}
+
+.servicios-container{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+gap:40px;
+}
+
+.servicio-card{
+background:white;
+width:280px;
+padding:30px;
+border-radius:10px;
+box-shadow:0 6px 18px rgba(0,0,0,0.15);
+transition:0.3s;
+}
+
+.servicio-card:hover{
+transform:translateY(-8px);
+}
+
+.servicio-card h3{
+color:#003399;
+margin-bottom:15px;
+}
+
+.servicio-card p{
+font-size:15px;
+line-height:1.6;
+}
+
+.servicio-card ul{
+margin-top:10px;
+padding-left:18px;
+}
+
+/* TABLA */
+
+.tabla-servicios{
+margin-top:70px;
+}
+
+.tabla-servicios h2{
+text-align:center;
+color:#003399;
+margin-bottom:30px;
+font-size:32px;
+}
+
+table{
+width:100%;
+border-collapse:collapse;
+background:white;
+box-shadow:0 4px 12px rgba(0,0,0,0.12);
+border-radius:10px;
+overflow:hidden;
+}
+
+thead{
+background:#003399;
+color:white;
+}
+
+th{
+padding:18px;
+font-size:17px;
+}
+
+td{
+padding:16px;
+text-align:center;
+border-bottom:1px solid #ddd;
+}
+
+tbody tr:nth-child(even){
+background:#f9f9f9;
+}
+
+tbody tr:hover{
+background:#eef4ff;
+transition:0.3s;
+}
+
+/* FOOTER */
+
+footer{
+background:#003399;
+color:white;
+text-align:center;
+padding:25px;
+margin-top:60px;
+font-size:15px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+
+<nav class="navbar">
+
+<div class="logo">
+<img src="logo.png">
+Noris
+</div>
+
+<div class="nav-buttons">
+<a href="index.html" class="nav-btn">Inicio</a>
+<a href="productos.html" class="nav-btn">Productos</a>
+<a href="servicios.html" class="nav-btn">Servicios</a>
+<a href="nosotros.html" class="nav-btn">Nosotros</a>
+<a href="contacto.html" class="nav-btn">Contacto</a>
+<a href="unete.html" class="nav-btn">Hazte cliente</a>
+</div>
+
+</nav>
+
+<!-- SECCION SERVICIOS -->
+
+<section class="servicios">
+
+<div class="servicios-overlay">
+
+<h1>Nuestros Servicios Bancarios</h1>
+
+<div class="servicios-container">
+
+<div class="servicio-card">
+
+<h3>Banca en Línea</h3>
+
+<p>Administra tus cuentas desde cualquier lugar mediante nuestra plataforma digital.</p>
+
+<ul>
+<li>Consulta de saldo</li>
+<li>Transferencias rápidas</li>
+<li>Pagos en línea</li>
+<li>Historial de movimientos</li>
+</ul>
+
+</div>
+
+<div class="servicio-card">
+
+<h3>Transferencias Bancarias</h3>
+
+<p>Envía dinero de forma rápida y segura a otras cuentas bancarias.</p>
+
+<ul>
+<li>Transferencias nacionales</li>
+<li>Envíos entre cuentas Noris</li>
+<li>Programación de pagos</li>
+<li>Confirmación inmediata</li>
+</ul>
+
+</div>
+
+<div class="servicio-card">
+
+<h3>Pago de Servicios</h3>
+
+<p>Paga tus servicios básicos directamente desde tu cuenta bancaria.</p>
+
+<ul>
+<li>Luz</li>
+<li>Agua</li>
+<li>Internet</li>
+<li>Teléfono</li>
+</ul>
+
+</div>
+
+<div class="servicio-card">
+
+<h3>Atención al Cliente</h3>
+
+<p>Nuestro equipo está disponible para resolver tus dudas y brindarte apoyo.</p>
+
+<ul>
+<li>Asesoría financiera</li>
+<li>Soporte telefónico</li>
+<li>Atención en sucursal</li>
+<li>Resolución de problemas</li>
+</ul>
+
+</div>
+
+<div class="servicio-card">
+
+<h3>Seguridad Bancaria</h3>
+
+<p>Protegemos tus cuentas con tecnología avanzada de seguridad.</p>
+
+<ul>
+<li>Protección antifraude</li>
+<li>Verificación en dos pasos</li>
+<li>Alertas de movimientos</li>
+<li>Monitoreo de cuentas</li>
+</ul>
+
+</div>
+
+<div class="servicio-card">
+
+<h3>Banca Móvil</h3>
+
+<p>Accede a tus finanzas desde tu teléfono móvil con nuestra aplicación.</p>
+
+<ul>
+<li>App segura</li>
+<li>Pagos móviles</li>
+<li>Consulta rápida de saldo</li>
+<li>Transferencias desde tu celular</li>
+</ul>
+
+</div>
+
+</div>
+
+<!-- TABLA -->
+
+<div class="tabla-servicios">
+
+<h2>Horarios y Servicios Disponibles</h2>
+
+<table>
+
+<thead>
+
+<tr>
+<th>Servicio</th>
+<th>Disponibilidad</th>
+<th>Costo</th>
+<th>Tiempo de Atención</th>
+</tr>
+
+</thead>
+
+<tbody>
+
+<tr>
+<td>Transferencias Nacionales</td>
+<td>24/7</td>
+<td>$5 MXN</td>
+<td>Inmediato</td>
+</tr>
+
+<tr>
+<td>Pago de Servicios</td>
+<td>24/7</td>
+<td>Gratis</td>
+<td>1 minuto</td>
+</tr>
+
+<tr>
+<td>Atención en Sucursal</td>
+<td>Lun - Vie</td>
+<td>Gratis</td>
+<td>15 a 20 min</td>
+</tr>
+
+<tr>
+<td>Reposición de Tarjeta</td>
+<td>Lun - Sáb</td>
+<td>$120 MXN</td>
+<td>24 horas</td>
+</tr>
+
+<tr>
+<td>Asesoría Financiera</td>
+<td>Con cita previa</td>
+<td>Gratis</td>
+<td>30 min</td>
+</tr>
+
+</tbody>
+
+</table>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+
+<p>© 2026 Banco Noris - Todos los derechos reservados.</p>
+
+</footer>
+
+</body>
+
+</html>

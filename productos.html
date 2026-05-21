@@ -1,0 +1,272 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Productos | Banco Noris</title>
+
+<style>
+
+body{
+margin:0;
+font-family:Arial, sans-serif;
+background:#f4f6f9;
+}
+
+/* NAVBAR */
+
+.navbar{
+position:sticky;
+top:0;
+background:white;
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:15px 30px;
+box-shadow:0 2px 5px rgba(0,0,0,0.1);
+z-index:1000;
+}
+
+.logo{
+font-size:36px;
+font-weight:bold;
+color:#003399;
+
+display:flex;
+align-items:center;
+gap:10px;
+}
+
+.logo img{
+width:100px;
+height:100px;
+}
+
+.nav-buttons{
+display:flex;
+gap:20px;
+}
+
+.nav-btn{
+color:#003399;
+text-decoration:none;
+font-weight:600;
+font-size:18px;
+padding:8px 15px;
+border-bottom:3px solid transparent;
+}
+
+.nav-btn:hover{
+border-bottom:3px solid #0055cc;
+color:#0055cc;
+}
+
+
+/* SECCION PRODUCTOS */
+
+.productos{
+
+background-image:url("fondobanco.jpg.jpg");
+background-size:cover;
+background-position:center;
+
+padding:100px 40px;
+
+}
+
+.productos-overlay{
+
+background:rgba(255,255,255,0.92);
+padding:60px;
+border-radius:12px;
+
+}
+
+.productos h1{
+
+text-align:center;
+font-size:42px;
+color:#003399;
+margin-bottom:60px;
+
+}
+
+.productos-container{
+
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+gap:40px;
+
+}
+
+.producto-card{
+
+background:white;
+width:280px;
+padding:30px;
+
+border-radius:10px;
+
+box-shadow:0 6px 18px rgba(0,0,0,0.15);
+
+transition:0.3s;
+
+}
+
+.producto-card:hover{
+transform:translateY(-8px);
+}
+
+.producto-card h3{
+color:#003399;
+margin-bottom:15px;
+}
+
+.producto-card p{
+font-size:15px;
+line-height:1.6;
+}
+
+.producto-card ul{
+margin-top:10px;
+padding-left:18px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<nav class="navbar">
+
+<div class="logo">
+<img src="logo.png">
+Noris
+</div>
+
+<div class="nav-buttons">
+<a href="index.html" class="nav-btn">Inicio</a>
+<a href="productos.html" class="nav-btn">Productos</a>
+<a href="servicios.html" class="nav-btn">Servicios</a>
+<a href="nosotros.html" class="nav-btn">Nosotros</a>
+<a href="contacto.html" class="nav-btn">Contacto</a>
+<a href="unete.html" class="nav-btn">Hazte cliente</a>
+</div>
+
+</nav>
+
+
+<section class="productos">
+
+<div class="productos-overlay">
+
+<h1>Nuestros Productos Financieros</h1>
+
+<div class="productos-container">
+
+
+<div class="producto-card">
+
+<h3>Cuenta Noris Digital</h3>
+
+<p>Cuenta bancaria diseñada para administrar tu dinero fácilmente desde cualquier lugar.</p>
+
+<ul>
+<li>Sin comisión de apertura</li>
+<li>Tarjeta de débito incluida</li>
+<li>Banca en línea</li>
+<li>Transferencias nacionales</li>
+</ul>
+
+</div>
+
+
+<div class="producto-card">
+
+<h3>Cuenta Ahorro Futuro</h3>
+
+<p>Cuenta ideal para personas que desean ahorrar y generar rendimientos.</p>
+
+<ul>
+<li>Intereses competitivos</li>
+<li>Sin saldo mínimo</li>
+<li>Ahorro automático</li>
+<li>Estado de cuenta digital</li>
+</ul>
+
+</div>
+
+
+<div class="producto-card">
+
+<h3>Tarjeta Noris Platinum</h3>
+
+<p>Tarjeta de crédito premium con beneficios exclusivos.</p>
+
+<ul>
+<li>Programa de recompensas</li>
+<li>Compras internacionales</li>
+<li>Meses sin intereses</li>
+<li>Protección antifraude</li>
+</ul>
+
+</div>
+
+
+<div class="producto-card">
+
+<h3>Crédito Personal Noris</h3>
+
+<p>Financiamiento flexible para cumplir metas personales.</p>
+
+<ul>
+<li>Hasta $250,000 MXN</li>
+<li>Pagos mensuales accesibles</li>
+<li>Tasas preferenciales</li>
+<li>Aprobación rápida</li>
+</ul>
+
+</div>
+
+
+<div class="producto-card">
+
+<h3>Crédito Hipotecario Noris</h3>
+
+<p>Producto diseñado para adquirir vivienda con financiamiento.</p>
+
+<ul>
+<li>Plazos hasta 30 años</li>
+<li>Tasas competitivas</li>
+<li>Seguro de vivienda incluido</li>
+<li>Asesoría personalizada</li>
+</ul>
+
+</div>
+
+
+<div class="producto-card">
+
+<h3>Cuenta Empresarial Noris</h3>
+
+<p>Cuenta financiera diseñada para empresas y negocios.</p>
+
+<ul>
+<li>Control de pagos</li>
+<li>Transferencias empresariales</li>
+<li>Gestión financiera</li>
+<li>Soporte especializado</li>
+</ul>
+
+</div>
+
+
+</div>
+
+</div>
+
+</section>
+
+</body>
+</html>

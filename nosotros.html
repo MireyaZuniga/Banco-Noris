@@ -1,0 +1,296 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Nosotros | Banco Noris</title>
+
+<style>
+
+body{
+margin:0;
+font-family:Arial, sans-serif;
+background:#f4f6f9;
+}
+
+/* NAVBAR */
+
+.navbar{
+position:sticky;
+top:0;
+background:white;
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:15px 30px;
+box-shadow:0 2px 5px rgba(0,0,0,0.1);
+z-index:1000;
+}
+
+.logo{
+font-size:36px;
+font-weight:bold;
+color:#003399;
+display:flex;
+align-items:center;
+gap:10px;
+}
+
+.logo img{
+width:100px;
+height:100px;
+}
+
+.nav-buttons{
+display:flex;
+gap:20px;
+}
+
+.nav-btn{
+color:#003399;
+text-decoration:none;
+font-weight:600;
+font-size:18px;
+padding:8px 15px;
+border-bottom:3px solid transparent;
+transition:0.3s;
+}
+
+.nav-btn:hover{
+border-bottom:3px solid #0055cc;
+color:#0055cc;
+}
+
+
+/* SECCION NOSOTROS */
+
+.nosotros{
+
+background-image:url("fondobanco.jpg.jpg");
+background-size:cover;
+background-position:center;
+padding:100px 40px;
+
+}
+
+/* CUADRO TRANSPARENTE */
+
+.nosotros-overlay{
+
+background:rgba(255,255,255,0.80);
+backdrop-filter:blur(5px);
+
+padding:60px;
+border-radius:20px;
+
+max-width:1100px;
+margin:auto;
+
+box-shadow:0 8px 25px rgba(0,0,0,0.25);
+
+}
+
+.nosotros h1{
+
+text-align:center;
+font-size:42px;
+color:#003399;
+margin-bottom:40px;
+
+}
+
+.nosotros p{
+
+font-size:17px;
+line-height:1.8;
+max-width:900px;
+margin:auto;
+margin-bottom:40px;
+text-align:center;
+color:#222;
+
+}
+
+
+/* MISION VISION */
+
+.info-container{
+
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+gap:40px;
+margin-top:40px;
+
+}
+
+.info-box{
+
+background:white;
+width:300px;
+padding:30px;
+
+border-radius:10px;
+
+box-shadow:0 6px 18px rgba(0,0,0,0.15);
+
+}
+
+.info-box h3{
+color:#003399;
+margin-bottom:15px;
+text-align:center;
+}
+
+.info-box p{
+text-align:center;
+margin:0;
+}
+
+
+/* VALORES */
+
+.valores{
+
+margin-top:60px;
+text-align:center;
+
+}
+
+.valores h2{
+
+font-size:32px;
+color:#003399;
+margin-bottom:30px;
+
+}
+
+.valores ul{
+
+list-style:none;
+padding:0;
+font-size:18px;
+
+}
+
+.valores li{
+margin:10px 0;
+color:#222;
+}
+
+
+/* RESPONSIVE */
+
+@media(max-width:900px){
+
+.navbar{
+flex-direction:column;
+gap:20px;
+}
+
+.nav-buttons{
+flex-wrap:wrap;
+justify-content:center;
+}
+
+.nosotros{
+padding:50px 20px;
+}
+
+.nosotros-overlay{
+padding:35px;
+}
+
+.nosotros h1{
+font-size:34px;
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<nav class="navbar">
+
+<div class="logo">
+<img src="logo.png">
+Noris
+</div>
+
+<div class="nav-buttons">
+<a href="index.html" class="nav-btn">Inicio</a>
+<a href="productos.html" class="nav-btn">Productos</a>
+<a href="servicios.html" class="nav-btn">Servicios</a>
+<a href="nosotros.html" class="nav-btn">Nosotros</a>
+<a href="contacto.html" class="nav-btn">Contacto</a>
+<a href="unete.html" class="nav-btn">Hazte cliente</a>
+</div>
+
+</nav>
+
+
+<section class="nosotros">
+
+<div class="nosotros-overlay">
+
+<h1>Sobre Banco Noris</h1>
+
+<p>
+Banco Noris es una institución financiera comprometida con brindar soluciones seguras, accesibles y modernas para la administración del dinero de nuestros clientes. Nuestro objetivo es ofrecer productos y servicios bancarios que permitan a las personas, familias y empresas alcanzar sus metas financieras con confianza.
+</p>
+
+<p>
+Desde nuestra fundación, trabajamos con el propósito de innovar constantemente en nuestros servicios, utilizando tecnología avanzada y un equipo profesional dedicado a ofrecer atención de calidad. En Banco Noris creemos que la confianza y la transparencia son la base de una relación sólida con nuestros clientes.
+</p>
+
+
+<div class="info-container">
+
+<div class="info-box">
+
+<h3>Misión</h3>
+
+<p>
+Brindar soluciones financieras confiables, seguras e innovadoras que ayuden a nuestros clientes a administrar su dinero y alcanzar sus objetivos económicos.
+</p>
+
+</div>
+
+
+<div class="info-box">
+
+<h3>Visión</h3>
+
+<p>
+Ser una institución financiera líder reconocida por su innovación, confianza y compromiso con el bienestar financiero de nuestros clientes.
+</p>
+
+</div>
+
+</div>
+
+
+<div class="valores">
+
+<h2>Nuestros Valores</h2>
+
+<ul>
+
+<li>✔ Confianza</li>
+<li>✔ Transparencia</li>
+<li>✔ Seguridad</li>
+<li>✔ Innovación</li>
+<li>✔ Compromiso con nuestros clientes</li>
+
+</ul>
+
+</div>
+
+</div>
+
+</section>
+
+</body>
+</html>

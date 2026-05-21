@@ -1,0 +1,485 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Contacto | Banco Noris</title>
+
+<style>
+
+body{
+margin:0;
+font-family:Arial, sans-serif;
+background:#f4f6f9;
+}
+
+/* NAVBAR */
+
+.navbar{
+position:sticky;
+top:0;
+background:white;
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:15px 30px;
+box-shadow:0 2px 5px rgba(0,0,0,0.1);
+z-index:1000;
+}
+
+.logo{
+font-size:36px;
+font-weight:bold;
+color:#003399;
+display:flex;
+align-items:center;
+gap:10px;
+}
+
+.logo img{
+width:100px;
+height:100px;
+}
+
+.nav-buttons{
+display:flex;
+gap:20px;
+}
+
+.nav-btn{
+color:#003399;
+text-decoration:none;
+font-weight:600;
+font-size:18px;
+padding:8px 15px;
+border-bottom:3px solid transparent;
+transition:0.3s;
+}
+
+.nav-btn:hover{
+border-bottom:3px solid #0055cc;
+color:#0055cc;
+}
+
+/* MARQUESINA */
+
+.marquesina{
+background:#003399;
+color:white;
+padding:12px 0;
+overflow:hidden;
+white-space:nowrap;
+font-size:17px;
+font-weight:bold;
+}
+
+.marquesina span{
+display:inline-block;
+padding-left:100%;
+animation:mover 18s linear infinite;
+}
+
+@keyframes mover{
+0%{
+transform:translateX(0);
+}
+100%{
+transform:translateX(-100%);
+}
+}
+
+/* CONTENEDOR GENERAL */
+
+.contacto-wrapper{
+display:flex;
+gap:30px;
+padding:40px;
+align-items:flex-start;
+}
+
+/* PUBLICIDAD */
+
+.publicidad-lateral{
+width:280px;
+display:flex;
+flex-direction:column;
+gap:25px;
+position:sticky;
+top:120px;
+}
+
+.publicidad-box{
+background:white;
+border-radius:15px;
+overflow:hidden;
+box-shadow:0 4px 12px rgba(0,0,0,0.15);
+transition:0.3s;
+}
+
+.publicidad-box:hover{
+transform:scale(1.03);
+}
+
+.publicidad-box img{
+width:100%;
+height:220px;
+object-fit:cover;
+display:block;
+}
+
+/* IMAGEN AJUSTADA */
+
+.publicidad-ajustada{
+width:100%;
+height:260px;
+object-fit:contain;
+background:#fff;
+padding:10px;
+display:block;
+}
+
+.publicidad-texto{
+padding:15px;
+text-align:center;
+}
+
+.publicidad-texto h3{
+color:#003399;
+margin-bottom:10px;
+font-size:22px;
+}
+
+.publicidad-texto p{
+font-size:15px;
+color:#444;
+}
+
+.publicidad-box a{
+text-decoration:none;
+}
+
+/* CONTACTO */
+
+.contacto{
+flex:1;
+background-size:cover;
+background-position:center;
+}
+
+.contacto h1{
+text-align:center;
+color:#003399;
+font-size:40px;
+margin-bottom:50px;
+}
+
+/* GRID */
+
+.contacto-grid{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:60px;
+max-width:1000px;
+margin:auto;
+}
+
+/* INFO */
+
+.info-contacto{
+background:white;
+padding:30px;
+border-radius:10px;
+box-shadow:0 4px 10px rgba(0,0,0,0.1);
+}
+
+.info-contacto h3{
+color:#003399;
+margin-top:20px;
+}
+
+.info-contacto p{
+font-size:17px;
+margin:6px 0;
+line-height:1.6;
+}
+
+/* FORMULARIO */
+
+.formulario{
+background:#f2f5fb;
+padding:30px;
+border-radius:10px;
+box-shadow:0 4px 10px rgba(0,0,0,0.1);
+}
+
+.formulario input,
+.formulario textarea{
+width:100%;
+padding:12px;
+margin-bottom:15px;
+border:1px solid #ccc;
+border-radius:6px;
+font-size:15px;
+box-sizing:border-box;
+}
+
+.formulario button{
+background:#003399;
+color:white;
+border:none;
+padding:12px;
+width:100%;
+border-radius:6px;
+font-size:16px;
+cursor:pointer;
+transition:0.3s;
+}
+
+.formulario button:hover{
+background:#0055cc;
+}
+
+/* SUCURSALES */
+
+.sucursales{
+margin-top:70px;
+max-width:900px;
+margin-left:auto;
+margin-right:auto;
+background:white;
+padding:35px;
+border-radius:10px;
+box-shadow:0 4px 10px rgba(0,0,0,0.1);
+}
+
+.sucursales h2{
+text-align:center;
+color:#003399;
+margin-bottom:25px;
+}
+
+.sucursales ul{
+font-size:16px;
+line-height:1.9;
+}
+
+/* FOOTER */
+
+footer{
+background:#003399;
+color:white;
+text-align:center;
+padding:20px;
+margin-top:60px;
+font-size:15px;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:1100px){
+
+.contacto-wrapper{
+flex-direction:column;
+}
+
+.publicidad-lateral{
+width:100%;
+flex-direction:row;
+justify-content:center;
+position:static;
+}
+
+.publicidad-box{
+width:300px;
+}
+
+}
+
+@media(max-width:800px){
+
+.contacto-grid{
+grid-template-columns:1fr;
+}
+
+.publicidad-lateral{
+flex-direction:column;
+align-items:center;
+}
+
+.navbar{
+flex-direction:column;
+gap:20px;
+}
+
+.nav-buttons{
+flex-wrap:wrap;
+justify-content:center;
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+
+<nav class="navbar">
+
+<div class="logo">
+<img src="logo.png">
+Noris
+</div>
+
+<div class="nav-buttons">
+<a href="index.html" class="nav-btn">Inicio</a>
+<a href="productos.html" class="nav-btn">Productos</a>
+<a href="servicios.html" class="nav-btn">Servicios</a>
+<a href="nosotros.html" class="nav-btn">Nosotros</a>
+<a href="contacto.html" class="nav-btn">Contacto</a>
+<a href="unete.html" class="nav-btn">Hazte cliente</a>
+</div>
+
+</nav>
+
+<!-- MARQUESINA -->
+
+<div class="marquesina">
+<span>
+Banco Noris | Atención personalizada para todos nuestros clientes • 
+Créditos disponibles • Transferencias seguras • Atención en sucursales de Ciudad Juárez • 
+Servicio bancario confiable las 24 horas
+</span>
+</div>
+
+<!-- CONTENEDOR -->
+
+<div class="contacto-wrapper">
+
+<!-- PUBLICIDAD LATERAL -->
+
+<div class="publicidad-lateral">
+
+<!-- PUBLICIDAD 1 -->
+
+<div class="publicidad-box">
+
+<a href="https://manuelblasadete.github.io/PetSociety.dog/">
+
+<img src="promo MANUELITO.jpg" alt="Publicidad 1">
+
+<div class="publicidad-texto">
+<h3>Promoción Especial</h3>
+<p>Haz clic y descubre beneficios exclusivos.</p>
+</div>
+
+</a>
+
+</div>
+
+<!-- PUBLICIDAD 2 -->
+
+<div class="publicidad-box">
+
+<a href="https://cessarflores.github.io/Restaurante-Olas-Altas/">
+
+<img src="Publicidad empresa.jpg" alt="Publicidad 2" class="publicidad-ajustada">
+
+<div class="publicidad-texto">
+<h3>Nuevos Créditos</h3>
+<p>Conoce nuestras nuevas opciones financieras.</p>
+</div>
+
+</a>
+
+</div>
+
+</div>
+
+<!-- CONTACTO -->
+
+<section class="contacto">
+
+<h1>Contacto</h1>
+
+<div class="contacto-grid">
+
+<!-- INFORMACIÓN -->
+
+<div class="info-contacto">
+
+<h3>Teléfono</h3>
+<p>656 123 8080</p>
+
+<h3>Correo electrónico</h3>
+<p>bancoNorisJuarez@gmail.com</p>
+
+<h3>Horario de atención</h3>
+<p>Lunes a Viernes: 9:00 AM - 6:00 PM</p>
+<p>Sábado: 9:00 AM - 2:00 PM</p>
+
+<h3>Atención al cliente</h3>
+<p>
+Nuestro equipo está disponible para resolver cualquier duda relacionada 
+con cuentas, créditos o servicios financieros.
+</p>
+
+</div>
+
+<!-- FORMULARIO -->
+
+<div class="formulario">
+
+<input type="text" placeholder="Nombre completo">
+
+<input type="email" placeholder="Correo electrónico">
+
+<textarea rows="5" placeholder="Escribe tu mensaje"></textarea>
+
+<button>Enviar mensaje</button>
+
+</div>
+
+</div>
+
+<!-- SUCURSALES -->
+
+<div class="sucursales">
+
+<h2>Nuestras sucursales</h2>
+
+<ul>
+
+<li>Blvrd Zaragoza, Av. Tecnológico, Zaragoza, 32700 Juárez, Chih.</li>
+
+<li>Av. Paseo Triunfo de la República 2220, Partido Romero, 32030 Juárez, Chih.</li>
+
+<li>Av. Campos Eliseos 9050, Campos Elíseos, 32472 Juárez, Chih.</li>
+
+<li>Av Santiago Troncoso 604, Bosques de Salvarcar, 32574 Juárez, Chih.</li>
+
+<li>Calle Ramón Rayon & De Las Milpas 169, Valles, Juárez, Chih.</li>
+
+<li>Av. de Las Americas Supermanzana & Margaritas, 32300 Juárez, Chih.</li>
+
+<li>Blvd. Teófilo Borunda 8681, 32617 Juárez, Chih.</li>
+
+<li>Av. Tecnológico 5311, Comunitario Jarudo, 32650 Juárez, Chih.</li>
+
+</ul>
+
+</div>
+
+</section>
+
+</div>
+
+<!-- FOOTER -->
+
+<footer>
+<p>© 2026 Banco Noris - Todos los derechos reservados.</p>
+</footer>
+
+</body>
+</html>
